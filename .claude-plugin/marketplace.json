@@ -1,0 +1,21 @@
+{
+  "name": "claude-side-notes",
+  "owner": {
+    "name": "Bowen",
+    "url": "https://github.com/Bowenn"
+  },
+  "metadata": {
+    "description": "Find and open the Claude desktop app's side-session notes."
+  },
+  "plugins": [
+    {
+      "name": "side-notes",
+      "source": "./",
+      "description": "Find and open your Claude desktop app side-session notes: /side-notes opens the current session's notes folder (or its parent session's) in Finder, Explorer or your Linux file manager, lists every session's notes, or prints the path for an agent to read. macOS, Windows, Linux.",
+      "version": "0.2.0",
+      "category": "productivity",
+      "keywords": ["claude-desktop", "side-session", "side-session-notes", "notes", "handover", "open-folder", "finder", "explorer"],
+      "homepage": "https://github.com/Bowenn/claude-side-notes"
+    }
+  ]
+}
